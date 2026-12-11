@@ -108,7 +108,10 @@ function renderBody(pages) {
       },
     });
     const md = adaptForPdf(fs.readFileSync(path.join(root, file), 'utf8'), file);
-    sections.push(`<section class="chapter" id="${shortKey(file)}">\n${marked.parse(md)}\n</section>`);
+    // 행이 적은 표(머리행 포함 8행 이하)는 쪽 사이에서 나누지 않는다.
+    const htmlBody = marked.parse(md).replace(/<table>([\s\S]*?)<\/table>/g, (t, inner) =>
+      (inner.match(/<tr>/g) || []).length <= 8 ? `<table class="keep">${inner}</table>` : t);
+    sections.push(`<section class="chapter" id="${shortKey(file)}">\n${htmlBody}\n</section>`);
   }
   return sections.join('\n');
 }
@@ -138,6 +141,8 @@ const CSS = `
   blockquote p { margin: 0.5mm 0; }
   table { border-collapse: collapse; width: 100%; margin: 0 0 3mm; font-size: 9pt; break-inside: auto; }
   tr { break-inside: avoid; }
+  table.keep { break-inside: avoid; }
+  h2 + blockquote { break-after: avoid; }
   th, td { border: 1px solid #c9c9c9; padding: 1.4mm 2mm; vertical-align: top; text-align: left; word-break: keep-all; overflow-wrap: break-word; }
   th:first-child, td:first-child { min-width: 6.5em; }
   th { background: #eef1f4; }
