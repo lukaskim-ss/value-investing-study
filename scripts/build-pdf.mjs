@@ -90,6 +90,12 @@ function renderBody(pages) {
           if (isReadme && inToc && depth === 3) return `<p class="toc-stage" id="${id}">${inner}</p>\n`;
           return `<h${depth} id="${id}">${inner}</h${depth}>\n`;
         },
+        // 굵은 글씨 하나로만 된 문단(예: "기억할 것")은 소제목처럼 다음 내용과 붙여 둔다.
+        paragraph({ tokens }) {
+          const inner = this.parser.parseInline(tokens);
+          const labelOnly = tokens.length === 1 && tokens[0].type === 'strong';
+          return labelOnly ? `<p class="label">${inner}</p>\n` : `<p>${inner}</p>\n`;
+        },
         link({ href, tokens }) {
           const target = rewriteHref(href, file);
           const a = `<a href="${target}">${this.parser.parseInline(tokens)}</a>`;
@@ -122,7 +128,8 @@ const CSS = `
   h2 { font-size: 14pt; margin: 8mm 0 3mm; padding-bottom: 1mm; border-bottom: 1px solid #ccc; break-after: avoid; }
   h3 { font-size: 11.5pt; margin: 5mm 0 2mm; break-after: avoid; }
   p, ul, ol { margin: 0 0 2.5mm; }
-  p:has(> strong:only-child) { break-after: avoid; margin-bottom: 1.5mm; }
+  p, li, blockquote { word-break: keep-all; overflow-wrap: break-word; }
+  p.label { break-after: avoid; margin-bottom: 1.5mm; }
   ul, ol { padding-left: 6mm; }
   li { margin: 0.6mm 0; }
   input[type=checkbox] { appearance: none; width: 3mm; height: 3mm; border: 1px solid #555; border-radius: 2px; margin: 0 1.5mm 0 0; vertical-align: -0.4mm; }
@@ -131,18 +138,20 @@ const CSS = `
   blockquote p { margin: 0.5mm 0; }
   table { border-collapse: collapse; width: 100%; margin: 0 0 3mm; font-size: 9pt; break-inside: auto; }
   tr { break-inside: avoid; }
-  th, td { border: 1px solid #c9c9c9; padding: 1.4mm 2mm; vertical-align: top; text-align: left; word-break: keep-all; overflow-wrap: anywhere; }
+  th, td { border: 1px solid #c9c9c9; padding: 1.4mm 2mm; vertical-align: top; text-align: left; word-break: keep-all; overflow-wrap: break-word; }
   th:first-child, td:first-child { min-width: 6.5em; }
   th { background: #eef1f4; }
   code { font-family: 'DejaVu Sans Mono', 'Nanum Gothic Coding', monospace; font-size: 8.6pt; background: #f2f2f2; padding: 0 1mm; border-radius: 2px; }
   pre { background: #f6f6f6; border: 1px solid #ddd; padding: 2.5mm 3mm; white-space: pre-wrap; word-break: break-word; break-inside: avoid; margin: 0 0 3mm; }
   pre code { background: none; padding: 0; font-size: 8.4pt; line-height: 1.55; }
   a { color: #2a5d9f; text-decoration: none; }
-  hr { border: 0; border-top: 1px solid #e3e3e3; margin: 5mm 0; }
+  hr { display: none; }
   #f0 li { margin: 0.2mm 0; }
   #f0 ul { margin-bottom: 1.5mm; }
   .toc-stage { font-weight: 700; margin: 3mm 0 1mm; }
   .pg { float: right; color: #666; font-weight: 400; }
+  #f8 th, #f8 td { padding: 1mm 2mm; }
+  #f8 table { font-size: 8.6pt; line-height: 1.45; }
 `;
 const page = (body) => `<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
