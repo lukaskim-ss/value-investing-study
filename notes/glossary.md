@@ -2,7 +2,7 @@
 
 [← 목차](../README.md) · [공식 모음](formulas.md)
 
-> 노트에 나오는 용어를 한 줄로 정의했다. 가나다순, 영문 약어는 알파벳순이다. 그리스 문자는 맨 끝 "기호"에 있다.
+> 이 책에 나오는 용어를 한 줄로 정의했다. 가나다순, 영문 약어는 알파벳순이다. 그리스 문자는 맨 끝 "기호"에 있다.
 
 ## 한글
 
@@ -39,7 +39,7 @@
 | CAPM | 자기자본비용을 구하는 모형 | [3-2](03-valuation.md#3-2-자본비용과-wacc) |
 | CB | 전환사채. 주식으로 바꿀 수 있는 사채 | [3-4](03-valuation.md#3-4-절대가치-모델) |
 | CCC | 현금전환주기. DSO + DIO − DPO | [2-5](02-financial-statement-analysis.md#2-5-안정성과-활동성-지표) |
-| DART | 금융감독원 전자공시시스템 (dart.fss.or.kr) | [1-4](01-accounting-basics.md#1-4-주석-읽는-법) |
+| DART | 금융감독원 전자공시시스템 ([dart.fss.or.kr](https://dart.fss.or.kr)) | [1-4](01-accounting-basics.md#1-4-주석-읽는-법) |
 | DCF | 현금흐름할인법 | [3-4](03-valuation.md#3-4-절대가치-모델) |
 | DDM | 배당할인모델. 미래 배당의 현재가치로 주가를 구함 | [3-4](03-valuation.md#3-4-절대가치-모델) |
 | DSO / DIO / DPO | 매출채권 회수일수 / 재고 보유일수 / 매입채무 지급일수 | [2-5](02-financial-statement-analysis.md#2-5-안정성과-활동성-지표) |
