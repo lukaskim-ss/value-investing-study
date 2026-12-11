@@ -1,44 +1,59 @@
-# 가치투자 기초 훈련 스케줄
+# 가치투자 기초 노트
 
-### 1단계: 회계 기초 (1~3주)
-- 회계 등식과 복식부기
-- 발생주의와 현금주의
-- 재무제표 4종의 구조와 연결 관계
-- 주석 읽는 법
+핵심만 요약한 복습용 노트입니다. 잊어버렸을 때 아래 목차에서 바로 찾아봅니다.
 
-### 2단계: 재무제표 분석 (4~7주)
-- 손익계산서: 매출, 원가, 영업이익, 비경상 항목
-- 재무상태표: 자산 구성, 부채 구조, 운전자본
-- 현금흐름표: 영업, 투자, 재무 현금흐름과 FCF
-- 수익성: ROE, ROA, ROIC, 듀퐁 분석
-- 안정성과 활동성 지표
-- 이익의 질: 회계 이익과 현금흐름의 괴리
+**찾는 방법**
+- 주제로 찾기: 아래 목차의 링크를 누릅니다.
+- 공식만 찾기: [공식 모음](notes/formulas.md)
+- 키워드로 찾기: GitHub 저장소 화면에서 `/` 키를 누르거나 검색창에 단어(예: `ROIC`)를 입력합니다.
 
-### 3단계: 밸류에이션 (8~12주)
-- 화폐의 시간가치와 할인율
-- WACC와 자본비용
-- 상대가치: PER, PBR, EV/EBITDA, PSR
-- 절대가치: DCF, RIM(잔여이익모델), 배당할인모델
-- 성장률과 터미널 밸류 가정
-- 민감도 분석
+**각 주제의 구성:** 한 줄 요약 → 핵심 → 기억할 것 또는 체크리스트
 
-### 4단계: 기업·산업 분석 (13~16주)
-- 비즈니스 모델 분석
-- 경쟁우위(해자)
-- 산업 구조: 5 Forces, 산업 사이클
-- 경영진과 자본배분 평가
-- 지배구조와 주주환원
+---
 
-### 5단계: 가치투자 철학과 원칙 (17~19주)
-- 그레이엄: 안전마진, 미스터 마켓
-- 버핏, 멍거: 우량 기업 장기 보유
-- 피셔: 성장주 분석
-- 행동재무학과 인지 편향
-- 리스크와 변동성의 구분
+## 목차
 
-### 6단계: 실전 적용 (20~24주~)
-- 투자 체크리스트 작성
-- 기업 분석 보고서 작성 연습
-- 포트폴리오 구성과 비중 관리
-- 매수·매도 기준 수립
-- 투자 일지와 복기
+### [1단계. 회계 기초](notes/01-accounting-basics.md) (1~3주)
+- [1-1. 회계 등식과 복식부기](notes/01-accounting-basics.md#1-1-회계-등식과-복식부기)
+- [1-2. 발생주의와 현금주의](notes/01-accounting-basics.md#1-2-발생주의와-현금주의)
+- [1-3. 재무제표 4종의 구조와 연결](notes/01-accounting-basics.md#1-3-재무제표-4종의-구조와-연결)
+- [1-4. 주석 읽는 법](notes/01-accounting-basics.md#1-4-주석-읽는-법)
+
+### [2단계. 재무제표 분석](notes/02-financial-statement-analysis.md) (4~7주)
+- [2-1. 손익계산서](notes/02-financial-statement-analysis.md#2-1-손익계산서)
+- [2-2. 재무상태표](notes/02-financial-statement-analysis.md#2-2-재무상태표)
+- [2-3. 현금흐름표](notes/02-financial-statement-analysis.md#2-3-현금흐름표)
+- [2-4. 수익성 지표](notes/02-financial-statement-analysis.md#2-4-수익성-지표)
+- [2-5. 안정성과 활동성 지표](notes/02-financial-statement-analysis.md#2-5-안정성과-활동성-지표)
+- [2-6. 이익의 질](notes/02-financial-statement-analysis.md#2-6-이익의-질)
+
+### [3단계. 밸류에이션](notes/03-valuation.md) (8~12주)
+- [3-1. 화폐의 시간가치와 할인율](notes/03-valuation.md#3-1-화폐의-시간가치와-할인율)
+- [3-2. 자본비용과 WACC](notes/03-valuation.md#3-2-자본비용과-wacc)
+- [3-3. 상대가치 (멀티플)](notes/03-valuation.md#3-3-상대가치-멀티플)
+- [3-4. 절대가치 모델](notes/03-valuation.md#3-4-절대가치-모델)
+- [3-5. 성장률과 터미널 밸류](notes/03-valuation.md#3-5-성장률과-터미널-밸류)
+- [3-6. 민감도 분석](notes/03-valuation.md#3-6-민감도-분석)
+
+### [4단계. 기업·산업 분석](notes/04-business-analysis.md) (13~16주)
+- [4-1. 비즈니스 모델 분석](notes/04-business-analysis.md#4-1-비즈니스-모델-분석)
+- [4-2. 경쟁우위 (해자)](notes/04-business-analysis.md#4-2-경쟁우위-해자)
+- [4-3. 산업 구조](notes/04-business-analysis.md#4-3-산업-구조)
+- [4-4. 경영진과 자본배분](notes/04-business-analysis.md#4-4-경영진과-자본배분)
+- [4-5. 지배구조와 주주환원](notes/04-business-analysis.md#4-5-지배구조와-주주환원)
+
+### [5단계. 가치투자 철학과 원칙](notes/05-investment-philosophy.md) (17~19주)
+- [5-1. 벤저민 그레이엄](notes/05-investment-philosophy.md#5-1-벤저민-그레이엄)
+- [5-2. 워런 버핏과 찰리 멍거](notes/05-investment-philosophy.md#5-2-워런-버핏과-찰리-멍거)
+- [5-3. 필립 피셔](notes/05-investment-philosophy.md#5-3-필립-피셔)
+- [5-4. 행동재무학과 인지 편향](notes/05-investment-philosophy.md#5-4-행동재무학과-인지-편향)
+- [5-5. 리스크와 변동성의 구분](notes/05-investment-philosophy.md#5-5-리스크와-변동성의-구분)
+
+### [6단계. 실전 적용](notes/06-practice.md) (20~24주~)
+- [6-1. 투자 체크리스트](notes/06-practice.md#6-1-투자-체크리스트)
+- [6-2. 기업 분석 보고서 템플릿](notes/06-practice.md#6-2-기업-분석-보고서-1페이지-템플릿)
+- [6-3. 포트폴리오 구성과 비중 관리](notes/06-practice.md#6-3-포트폴리오-구성과-비중-관리)
+- [6-4. 매수·매도 기준](notes/06-practice.md#6-4-매수매도-기준)
+- [6-5. 투자 일지와 복기](notes/06-practice.md#6-5-투자-일지와-복기)
+
+### [공식 모음](notes/formulas.md)
